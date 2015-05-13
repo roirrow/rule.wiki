@@ -1,7 +1,7 @@
 demo
 一个简单的使用场景，库存调度：
 
-规则配置：
+假如我使用mysql存储规则配置，那么规则内容为：
 
 insert into rule(rule_name,group_type,group_name,match_condition,execute_content) values ("低价优先",1,"库存占位","true",
 "
