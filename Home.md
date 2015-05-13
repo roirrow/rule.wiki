@@ -2,6 +2,7 @@ demo
 一个简单的使用场景，库存调度：
 
 规则配置：
+
 insert into rule(rule_name,group_type,group_name,match_condition,execute_content) values ("低价优先",1,"库存占位","true",
 "
 for(int i =0;i<roundInfoList.size();i++) 
@@ -16,7 +17,9 @@ roundInfoList.set(j, sr);
 } 
 }
 }");
+
 规则调度代码：
+
 RuleRunner ruleRunner = new RuleRunner();
 RuleContext<String,Object> ruleContext = new RuleContext<String,Object>();
 ruleContext.put("roundInfoList", roundInfoList);//这里设置规则执行上下文信息
